@@ -9,7 +9,6 @@ namespace EoneGymTrack.src.Domain
     {
         public string Nome { get; private set; }
         public int Idade { get; private set; }
-
         public DateTime DataNascimento { get; private set; }
         public double Peso { get; private set; }
         public double Altura { get; private set; }
@@ -22,9 +21,9 @@ namespace EoneGymTrack.src.Domain
                 Altura = altura;
                 
                 if (!Validar())
-            {
+                {
                 throw new ArgumentException("Dados invalidos pra criar user");
-            }
+                }
         }
 
         public bool Validar()
