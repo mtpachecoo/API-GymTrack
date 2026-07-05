@@ -8,14 +8,14 @@ namespace EoneGymTrack.src.Domain
     public class WorkoutSet : IValidatable
     {
         public int SetNumber { get; private set; }
-        public Exercise Exercisee { get; private set; }
+        public Exercise Exercise { get; private set; }
         public int RepNumber { get; private set; }
 
-        public WorkoutSet(int  setNumber, Exercise exercisee, int repNumber)
+        public WorkoutSet(int  setNumber, Exercise exercise, int repNumber)
         {
             SetNumber = setNumber;
-            Exercisee = exercisee;
             RepNumber = repNumber;
+            Exercise = exercise;
 
             if (!Validar())
             {
@@ -25,7 +25,7 @@ namespace EoneGymTrack.src.Domain
 
         public bool Validar()
         {
-            return (Exercisee != null && SetNumber > 0 && RepNumber > 0);
+            return (Exercise != null && SetNumber > 0 && RepNumber > 0);
         }
     }
 }
