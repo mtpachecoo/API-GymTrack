@@ -1,4 +1,5 @@
-﻿using EoneGymTrack.src.Interface;
+﻿using EoneGymTrack.src.Enum;
+using EoneGymTrack.src.Interface;
 using System;
 using System.Collections.Generic;
 using System.Text;
