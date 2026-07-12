@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace EoneGymTrack.src.Enum
+namespace EoneGymTrack.src.Domain
 {
     public enum MuscleGroup
     {
