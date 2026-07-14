@@ -1,4 +1,4 @@
-using GymTrack.Api.Repositories;
+using GymTrack.Api.src.Repositories;
 using Microsoft.Extensions.Options;
 
 var builder = WebApplication.CreateBuilder(args);

@@ -1,4 +1,4 @@
-﻿namespace GymTrack.Api.Domain
+﻿namespace GymTrack.Api.src.Domain
 {
     public class WorkoutSet : IValidatable
     {

@@ -1,6 +1,6 @@
-﻿using GymTrack.Api.Domain;
+﻿using GymTrack.Api.src.Domain;
 
-namespace GymTrack.Api.Repositories
+namespace GymTrack.Api.src.Repositories
 {
     public class InMemoryExerciseRepository : IExerciseRepository
     {
