@@ -3,12 +3,12 @@
     public class Exercise : IValidatable
     {
         public string Nome { get; private set; }
-        public MuscleGroup MuscleeGroup { get; private set; }
+        public MuscleGroup MuscleGroup { get; private set; }
 
-        public Exercise(string nome, MuscleGroup muscleeGroup)
+        public Exercise(string nome, MuscleGroup muscleGroup)
         {
             Nome = nome;
-            MuscleeGroup = muscleeGroup;
+            MuscleGroup = muscleGroup;
 
             if (!Validar())
             {
@@ -18,7 +18,7 @@
 
         public bool Validar()
         {
-            return (!string.IsNullOrEmpty(Nome) && Enum.IsDefined(typeof(MuscleGroup), MuscleeGroup));
+            return (!string.IsNullOrEmpty(Nome) && Enum.IsDefined(typeof(MuscleGroup), MuscleGroup));
         }
     }
 }
