@@ -1,4 +1,3 @@
 <Solution>
-  <Project Path="EoneGymTrack/EoneGymTrack.csproj" />
   <Project Path="GymTrack.Api/GymTrack.Api.csproj" />
 </Solution>
